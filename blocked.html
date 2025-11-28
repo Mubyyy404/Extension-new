@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>WebGuard Blocked</title>
+  <style>
+    body { background: #e74c3c; color: white; font-family: sans-serif; text-align: center; padding-top: 50px; }
+    .box { background: rgba(0,0,0,0.2); margin: 0 auto; padding: 40px; width: 80%; max-width: 600px; border-radius: 10px; }
+    h1 { margin: 0 0 20px 0; }
+    button { padding: 10px 20px; font-size: 16px; cursor: pointer; background: white; border: none; border-radius: 5px; color: #c0392b; font-weight: bold;}
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>🚫 Website Blocked</h1>
+    <p>This site was flagged as dangerous.</p>
+    <p id="reason" style="font-family: monospace; background: rgba(0,0,0,0.3); padding: 10px;"></p>
+    <br>
+    <button id="back">Go Back Safely</button>
+  </div>
+  <script src="blocked.js"></script>
+</body>
+</html>
